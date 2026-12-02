@@ -8,7 +8,7 @@ MS in Computer Science @ George Washington University (2027)
 
 **Flow — Full-stack weekly planner**
 
-Building a calendar and task planner with React, TypeScript, FastAPI, and PostgreSQL. The application supports recurring events, drag-and-drop editing, and undo, with Google OAuth, server-side sessions, database-level tenant isolation, optimistic concurrency, and atomic transactions. Deployed on Railway using Docker.
+Building a calendar and task planner with React, TypeScript, FastAPI, and PostgreSQL. The application supports recurring events, drag-and-drop editing, and undo, with Google OAuth, server-side sessions, user-scoped data access and composite foreign keys preventing cross-user relationships, optimistic concurrency, and atomic transactions. Deployed on Railway using Docker.
 
 ## Previous work
 
