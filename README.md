@@ -1,22 +1,27 @@
 # Ya-Wen Cheng
 
-Full-stack engineer building [AIGO](https://www.my-aigo.com), a B2B restaurant supply store —
-backend integrations on Cloudflare Workers and a Shopify theme customized and redesigned across all pages with new custom sections.
+Software engineer interested in backend systems, AI applications, and automation.
 
 MS in Computer Science @ George Washington University (2027)
 
 ## What I'm working on
 
-**[shopify-draft-order-proxy](https://github.com/Ya-Wen-Cheng/shopify-draft-order-proxy)** —
-Cloudflare Worker handling B2B checkout, membership, and real-time cost tracking via Durable Objects. Running in production.
+**Flow — Full-stack weekly planner**
+
+Building a calendar and task planner with React, TypeScript, FastAPI, and PostgreSQL. The application supports recurring events, drag-and-drop editing, and undo, with Google OAuth, server-side sessions, database-level tenant isolation, optimistic concurrency, and atomic transactions. Deployed on Railway using Docker.
+
+## Previous work
+
+**[AIGO](https://www.my-aigo.com)** — Built backend integrations and ordering workflows for a B2B restaurant supply platform, including membership management, supplier cost tracking, and catalog automation. Source code is private.
 
 ## Tech
 
-**Edge / Backend** — Cloudflare Workers, Durable Objects, Node.js, Python (asyncio)  
-**Storefront** — Shopify Liquid, custom theme development  
-**APIs** — Shopify Admin GraphQL, REST, HMAC webhook verification  
-**Data** — SQLite, Pydantic, batch automation, GitHub Actions cron  
-**Testing** — Vitest, Playwright  
+**Languages** — Python, JavaScript, TypeScript, Java, SQL  
+**Backend & APIs** — FastAPI, Node.js, Express.js, SQLAlchemy, REST, GraphQL  
+**Databases** — PostgreSQL, MySQL, MongoDB, SQLite  
+**Infrastructure** — Docker, Cloudflare Workers, Durable Objects  
+**Testing & Automation** — Pytest, Vitest, Playwright, GitHub Actions  
+**AI & LLM** — Claude Code, Anthropic Claude API, MCP
 
 ## Contact
 
